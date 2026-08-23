@@ -1,0 +1,9 @@
+erDiagram
+    PRESTATARIO { int id_prestatario PK string nombre string correo UK }
+    EQUIPO { int id_equipo PK string codigo_equipo UK string categoria }
+    PRESTAMO { int id_prestamo PK int id_prestatario FK date fecha_prestamo date fecha_devolucion_prevista date fecha_devolucion_real string estado }
+    DETALLE_PRESTAMO { int id_detalle PK int id_prestamo FK int id_equipo FK int cantidad }
+
+    PRESTATARIO ||--o{ PRESTAMO : "realiza"
+    PRESTAMO ||--|{ DETALLE_PRESTAMO : "contiene"
+    EQUIPO ||--o{ DETALLE_PRESTAMO : "incluido_en"
