@@ -44,10 +44,3 @@ Abre tu cliente SQL y ejecuta los archivos exactamente en el siguiente orden:
 🛡️ validation.sql: Ejecuta sentencias intencionalmente inválidas para demostrar que la base de datos rechaza datos incorrectos (violaciones a UNIQUE, CHECK y FOREIGN KEY).
 
 
-### ¿Cómo actualizarlo en GitHub?
-Una vez que pegues esto en tu archivo local, abre tu terminal y ejecuta estos comandos para subir la actualización:
-```bash
-git add README.md
-git commit -m "Mejora visual y de contenido en el README"
-git push origin main
-```
